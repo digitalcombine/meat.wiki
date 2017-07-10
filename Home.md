@@ -1,6 +1,14 @@
 # Welcome to the Meat Programming Language!
 
-Things are under construction right now. Come back soon and we'll have more for you.
+_Things are under construction right now. Come back soon and we'll have more for you._
+
+The **Meat Programming Language** is designed to be a simple cross platform application development platform that is heavily inspired by the SmallTalk language.
+
+## Features
+
+* It's an Object Oriented language. Everything is an object and the language itself is defined by the objects methods. There is only a turn single key word, _super_.
+* Compiles into a cross platform byte code. Ideally, compile your application on any system and run anywhere.
+* A very simple syntax inspired by the Tcl language.
 
 ## Status
 Currently the project is under heavy development and not ready for use. Some of the things that are needed before a release can be made:
