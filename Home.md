@@ -4,11 +4,11 @@ _Things are under construction right now. Come back soon and we'll have more for
 
 The **Meat Programming Language** is designed to be a simple cross platform application development platform that is heavily inspired by the SmallTalk language.
 
-## Features
+## Goals and Objectives
 
-* It's an Object Oriented language. Everything is an object and the language itself is defined by the objects methods. There is only a turn single key word, _super_.
+* Meat is a very high level language with it's target audience being the average competent computer user. You don't have to be an experienced programming to use Meat.  
 * Compiles into a cross platform byte code. Ideally, compile your application on any system and run anywhere.
-* A very simple syntax inspired by the Tcl language.
+* A very simple syntax that can be learned very quickly with very simple libraries.
 
 ## Status
 Currently the project is under heavy development and not ready for use. Some of the things that are needed before a release can be made:
